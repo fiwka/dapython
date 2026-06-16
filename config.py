@@ -1,0 +1,11 @@
+DATASET_PATH = 'data/dataset.csv'
+STUDIO_ROOM = 'studii'
+ONE_ROOM = '1-komnatnye'
+TWO_ROOM = '2-komnatnye'
+THREE_ROOM = '3-komnatnye'
+FOUR_ROOM = '4-komnatnye'
+IN_CATEGORY_COUNT = 250
+VTORICHKA_URL = 'https://www.avito.ru/perm/kvartiry/prodam/{room}/vtorichka'
+NOVOSTROYKI_URL = 'https://www.avito.ru/perm/kvartiry/prodam/{room}/novostroyka'
+CATEGORIES = [VTORICHKA_URL, NOVOSTROYKI_URL]
+ROOMS = [STUDIO_ROOM, ONE_ROOM, TWO_ROOM, THREE_ROOM, FOUR_ROOM]
